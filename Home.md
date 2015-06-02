@@ -1,6 +1,6 @@
 # Welcome to the Energy Analysis for Dynamo wiki!
 
-##  Getting Started !
+##  Getting Started
 * Get familiar with [DynamoBIM](http://dynamobim.com) 
  * [How to Install DynamoBIM ?](https://www.youtube.com/watch?t=293&v=tjSVxWw19ew)
  * [Learn More!](http://dynamobim.com/learn/#16146)
