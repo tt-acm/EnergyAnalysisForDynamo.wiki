@@ -3,8 +3,11 @@
 ##  Getting Started !
 * Get familiar with [DynamoBIM](http://dynamobim.com) 
  * [How to Install DynamoBIM ?](https://www.youtube.com/watch?t=293&v=tjSVxWw19ew)
- * [Learn Dynamo](http://dynamobim.com/learn/#16146)
+ * [Learn Dynamo !](http://dynamobim.com/learn/#16146)
 * How to get Energy Analysis for Dynamo package ?
+ * In Dynamo, go to Menu > Packages > Search for Packages 
+ [Image Here]
+ * Search for "Energy Analysis for Dynamo" from window
 
 
 
