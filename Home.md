@@ -5,10 +5,13 @@
  * [How to Install DynamoBIM ?](https://www.youtube.com/watch?t=293&v=tjSVxWw19ew)
  * [Learn More!](http://dynamobim.com/learn/#16146)
 * How to get Energy Analysis for Dynamo package ?
- * In Dynamo, go to Menu > Packages > Search for Packages 
-[Insert Image Here]
+ * In Dynamo, go to Menu > Packages > Search for Packages
+ 
+    ![Menu > Packages > Search for Packages](https://cloud.githubusercontent.com/assets/4672688/7946675/eeaf1558-0945-11e5-908d-87a26a693074.PNG)
+ 
  * Search for "Energy Analysis for Dynamo" from window 
-[Insert Image Here ]
+
+    ![Dynamo Package Manager](https://cloud.githubusercontent.com/assets/4672688/7946810/f8d9c98c-0946-11e5-9457-3ae024c82102.PNG)
 
 
 ## Blog Posts
