@@ -27,5 +27,6 @@
 [Run Analysis and Read Results](https://www.youtube.com/watch?v=4zGQ58S1OT0)
 
 ## Sample Files
-Sample files come with the package. Browse the local directory location below. 
-C:\Users\%username%\AppData\Roaming\Dynamo\0.8\packages\Energy Analysis for  Dynamo\extra
+Sample files come with the package. Browse the local directory location below.
+
+    C:\Users\%username%\AppData\Roaming\Dynamo\0.8\packages\Energy Analysis for  Dynamo\extra
