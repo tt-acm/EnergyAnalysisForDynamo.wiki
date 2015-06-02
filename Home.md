@@ -9,4 +9,9 @@
 [Energy Analysis for Dynamo -  Open Beta Release !](http://core.thorntontomasetti.com/energy-analysis-for-dynamo-open-beta-release/)
 
 ## Videos
+[Vasari  Massing Demo](https://www.youtube.com/watch?v=Q-FzOfnaV1s)
+
+[Energy Model Preparation](https://www.youtube.com/watch?v=txsMMrAb2xk)
+
+[Run Analysis and Read Results](https://www.youtube.com/watch?v=4zGQ58S1OT0)
 ## Sample Files
