@@ -13,6 +13,11 @@
 
     ![Dynamo Package Manager](https://cloud.githubusercontent.com/assets/4672688/7946810/f8d9c98c-0946-11e5-9457-3ae024c82102.PNG)
 
+* Developer Settings
+ * Build 'Energy Analysis for Dynamo' Solution
+ * Before launch Dynamo, copy .dll under the folder '**...src\EnergyAnalysisForDynamo_UI\bin**' into '**C:\Program Files\Dynamo 0.8\Revit_2015\nodes**' 
+ * Now you need to import EA4D Library into Dynamo. Launch Dynamo addin from Revit, go to 'File' tab, click on 'Import Library...' and select '**EnergyAnalysisForDynamo.dll**' from '**...src\EnergyAnalysisForDynamo\bin**' folder.
+
 
 ## Blog Posts
 [Energy Analysis for Dynamo Announcement and Alpha Release](http://core.thorntontomasetti.com/energy-analysis-for-dynamo-announcement-and-alpha-release/)
